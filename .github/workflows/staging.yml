@@ -24,7 +24,7 @@ jobs:
     name: Convex (dev)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/setup-bun
       - name: Deploy Convex (development)
         uses: ./.github/actions/deploy-convex
